@@ -1,0 +1,15 @@
+﻿using NArchitecture.Core.Application.Responses;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Application.Features.Categories.Commands.Update;
+public class UpdatedCategoryResponse:IResponse
+{
+    public Guid Id { get; set; }
+    public string Name { get; set; } = default!;
+    public string? Description { get; set; }
+    public DateTime UpdatedDate { get; set; }
+}
